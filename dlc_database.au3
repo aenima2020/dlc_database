@@ -112,6 +112,8 @@ Global $DLCList[][] = [ _
     ["SP80", "Music Den Kit", "https://huggingface.co/datasets/aenimaaa/sp80/resolve/main/Sims4_DLC_SP80_Music_Den_Kit.zip", "", "0AA31355"], _
     ["SP81", "Prairie Dreams Kit", "https://huggingface.co/datasets/aenimaaa/SP81/resolve/main/Sims4_DLC_SP81_Prairie_Dreams.zip", "", "5F6D5DED"], _
     ["SP82", "Yard Charm Kit", "https://huggingface.co/datasets/aenimaaa/SP82/resolve/main/%5BSP82%5D%20Yard%20Charm%20Kit.zip", "", "FF8C6172"], _
+    ["SP83", "Mean Girls Capsule Kit", "https://huggingface.co/datasets/aenimaaa/sp83/resolve/main/Sims4_DLC_SP83_Mean_Girls_Capsule_Kit.zip", "", "C4FDB545"], _
+    ["SP84", "Clueless Capsule Kit", "https://huggingface.co/datasets/aenimaaa/sp84/resolve/main/Sims4_DLC_SP84_Clueless_Capsule_Kit.zip", "", "CE296741"], _
     ["FP01", "Holiday Celebration Pack", "https://huggingface.co/datasets/aenimaaa/FP01/resolve/main/Sims4_DLC_FP01_Holiday_Celebration_Pack.zip", "", "FC84BF04"] _
 ]
 
