@@ -115,6 +115,7 @@ Global $DLCList[][] = [ _
     ["SP83", "Mean Girls Capsule Kit", "https://huggingface.co/datasets/aenimaaa/sp83/resolve/main/Sims4_DLC_SP83_Mean_Girls_Capsule_Kit.zip", "", "C4FDB545"], _
     ["SP84", "Clueless Capsule Kit", "https://huggingface.co/datasets/aenimaaa/sp84/resolve/main/Sims4_DLC_SP84_Clueless_Capsule_Kit.zip", "", "CE296741"], _
     ["SP85", "Walk-In Closet Kit", "https://huggingface.co/datasets/aenimaaa/sp85/resolve/main/85.zip", "", ""], _
+    ["SP86", "Writers Room Kit", "https://huggingface.co/datasets/aenimaaa/sp86/resolve/main/86.zip", "", ""], _
     ["FP01", "Holiday Celebration Pack", "https://huggingface.co/datasets/aenimaaa/FP01/resolve/main/Sims4_DLC_FP01_Holiday_Celebration_Pack.zip", "", "FC84BF04"] _
 ]
 
